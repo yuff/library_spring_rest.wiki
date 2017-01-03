@@ -1,4 +1,4 @@
-1. Book <--> User @ManyToMany, join with table BORROWS,
+* Book <--> User @ManyToMany, join with table BORROWS,
 when add user to book, then save book, the join table not update, the reason is that previously use BOOKS table as inverse column. change user_id to inverse column, it worked!
 
 // from http://docs.jboss.org/hibernate/orm/4.3/manual/en-US/html/ch07.html
@@ -11,7 +11,7 @@ Changes made only to the inverse end of the association are not persisted. This 
     session.persist(book);               // The relationship will be saved
 
 
-2. the implement of custom repository name of BookRepository should be BookRepository + Impl
+*the implement of custom repository name of BookRepository should be BookRepository + Impl
 details：https://docs.spring.io/spring-data/jpa/docs/current/reference/html/#repositories.core-concepts
 should add @Transactional annotation, or there will be javax.persistence.TransactionRequiredException: No EntityManager with actual transaction available for current thread(Why exactly here?)
 
