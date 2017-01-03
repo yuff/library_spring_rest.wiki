@@ -11,7 +11,7 @@ Changes made only to the inverse end of the association are not persisted. This 
     session.persist(book);               // The relationship will be saved
 
 
-*the implement of custom repository name of BookRepository should be BookRepository + Impl
+* the implement of custom repository name of BookRepository should be BookRepository + Impl
 details：https://docs.spring.io/spring-data/jpa/docs/current/reference/html/#repositories.core-concepts
 should add @Transactional annotation, or there will be javax.persistence.TransactionRequiredException: No EntityManager with actual transaction available for current thread(Why exactly here?)
 
